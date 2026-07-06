@@ -1,0 +1,49 @@
+/* Block drag handle — positioned by LexicalDraggableBlockPlugin */
+.draggable-block-menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 4px;
+  opacity: 0;
+  cursor: grab;
+  transition:
+    transform 140ms ease-in-out,
+    opacity 160ms ease-in-out;
+  will-change: transform, opacity;
+}
+
+.draggable-block-menu:active {
+  cursor: grabbing;
+}
+
+.draggable-block-menu button {
+  display: flex;
+  height: 20px;
+  width: 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+}
+
+.draggable-block-menu button:hover {
+  background: var(--muted);
+  color: var(--foreground);
+}
+
+.draggable-block-target-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  pointer-events: none;
+  background: var(--primary);
+  opacity: 0;
+  will-change: transform;
+}

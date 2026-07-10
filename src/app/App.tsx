@@ -14,6 +14,6 @@ function App() {
             <ConfirmDialog />
         </TooltipProvider>
     );
-}
+} 
 
 export default App;
